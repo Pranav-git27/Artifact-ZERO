@@ -1,0 +1,5 @@
+{
+  "name": "SentinelAI Malware Simulator",
+  "description": "An AI-powered Malware Analysis & Risk Assessment Simulator for educational purposes. Analyze static features, predict malware types, map to MITRE ATT&CK, and generate risk scores.",
+  "requestFramePermissions": []
+}
